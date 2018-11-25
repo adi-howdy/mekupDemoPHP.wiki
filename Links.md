@@ -14,3 +14,7 @@ http://talkerscode.com/webtricks/simple-instant-comment-system-using-ajax.php
 drop down check
 
 https://www.codexworld.com/dynamic-dependent-select-box-using-jquery-ajax-php/
+
+good explanation on ajax requests:
+
+https://www.airpair.com/js/jquery-ajax-post-tutorial
