@@ -1,2 +1,8 @@
+show and hide depending on the option selected in the form 
+
 https://www.youtube.com/watch?v=3TvE-KgHZu8
 
+
+form validation with ajax
+
+http://thisinterestsme.com/simple-ajax-request-example-jquery-php/
