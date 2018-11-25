@@ -13,4 +13,4 @@ http://talkerscode.com/webtricks/simple-instant-comment-system-using-ajax.php
 
 drop down check
 
-http://talkerscode.com/webtricks/simple-instant-comment-system-using-ajax.php
+https://www.codexworld.com/dynamic-dependent-select-box-using-jquery-ajax-php/
