@@ -6,3 +6,11 @@ https://www.youtube.com/watch?v=3TvE-KgHZu8
 form validation with ajax
 
 http://thisinterestsme.com/simple-ajax-request-example-jquery-php/
+
+different forms set
+
+http://talkerscode.com/webtricks/simple-instant-comment-system-using-ajax.php
+
+drop down check
+
+http://talkerscode.com/webtricks/simple-instant-comment-system-using-ajax.php
