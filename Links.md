@@ -18,3 +18,6 @@ https://www.codexworld.com/dynamic-dependent-select-box-using-jquery-ajax-php/
 good explanation on ajax requests:
 
 https://www.airpair.com/js/jquery-ajax-post-tutorial
+
+paypal integration with php
+https://www.youtube.com/watch?v=dHUD5L5loVU
